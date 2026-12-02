@@ -9,12 +9,13 @@ return {
 			theme = "wave",
 			overrides = function(colors)
 				local p = colors.palette
+				local bg = "#0b0a10" -- matches ghostty/helix/bat
 				return {
-					Normal = { bg = p.sumiInk0 }, -- one shade darker than default
+					Normal = { bg = bg },
 					NormalFloat = { bg = p.sumiInk3 },
-					SignColumn = { bg = p.sumiInk0 },
-					LineNr = { bg = p.sumiInk0 },
-					CursorLineNr = { bg = p.sumiInk0 },
+					SignColumn = { bg = bg },
+					LineNr = { bg = bg },
+					CursorLineNr = { bg = bg },
 				}
 			end,
 		},
