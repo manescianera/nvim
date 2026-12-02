@@ -26,9 +26,7 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
 	spec = { import = "plugins" },
-	install = { colorscheme = { "keys-ocean" } },
+	install = { colorscheme = { "kanagawa" } },
 	change_detection = { notify = false },
 	rocks = { enabled = false }, -- no plugin here needs luarocks
 })
-
-vim.cmd.colorscheme("keys-ocean")
