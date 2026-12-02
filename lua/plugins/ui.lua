@@ -2,29 +2,6 @@
 
 return {
 	{
-		"rebelot/kanagawa.nvim",
-		lazy = false,
-		priority = 1000, -- load first so the colorscheme is available to lazy.nvim
-		opts = {
-			theme = "wave",
-			overrides = function(colors)
-				local p = colors.palette
-				return {
-					Normal = { bg = p.sumiInk0 }, -- one shade darker than default
-					NormalFloat = { bg = p.sumiInk3 },
-					SignColumn = { bg = p.sumiInk0 },
-					LineNr = { bg = p.sumiInk0 },
-					CursorLineNr = { bg = p.sumiInk0 },
-				}
-			end,
-		},
-		config = function(_, opts)
-			require("kanagawa").setup(opts)
-			vim.cmd.colorscheme("kanagawa")
-		end,
-	},
-
-	{
 		"nvim-mini/mini.icons",
 		lazy = false,
 		opts = {},
